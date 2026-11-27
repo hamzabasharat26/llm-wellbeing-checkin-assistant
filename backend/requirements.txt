@@ -1,0 +1,7 @@
+# Qalbix Dependencies
+fastapi
+uvicorn
+sqlalchemy
+google-generativeai
+pydantic
+python-dotenv
